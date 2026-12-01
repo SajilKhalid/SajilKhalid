@@ -29,6 +29,21 @@ Technology professional with a background in Information Technology and Cybersec
 
 ---
 
+### 🔍 Network Attack Surface & Vulnerability Assessment
+
+Conducted network reconnaissance, authentication traffic analysis, service enumeration, vulnerability assessment, and security configuration auditing within a simulated enterprise Active Directory environment.
+
+**Key Findings:**
+- Identified 4 responsive hosts and 15 open TCP ports.
+- Assessed 862 reported vulnerability findings.
+- Identified 274 failed CIS benchmark checks and developed remediation recommendations.
+
+**Tools:** Nmap • Wireshark • Wazuh • Active Directory • CIS Benchmarks
+
+[View Project →](https://github.com/SajilKhalid/Security-Lab-Practice/tree/main/featured-projects/network-attack-surface-assessment)
+
+---
+
 ### ☁️ Coming Soon: Cloud Security Lab
 <p>Building hands-on experience with AWS, cloud infrastructure, identity and access management, and cloud security fundamentals.
 
