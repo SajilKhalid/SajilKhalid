@@ -18,7 +18,7 @@ Technology professional with a background in Information Technology and Cybersec
 💬 &nbsp;Ask me about **Cybersecurity • CySA+ • Security+ • Networking • Technology**  
 ⚡ &nbsp;Fun fact: **I can solve a Rubik's cube.**
 
-### 🔐 Featured Projects
+# 🔐 Featured Projects
 
 ## 🛡️ Security Lab Practice
 <p>Hands-on cybersecurity labs covering networking, security controls, authentication, encryption, endpoint security, and security operations.
